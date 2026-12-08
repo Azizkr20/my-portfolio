@@ -51,15 +51,8 @@ export const siteConfig = {
       name: "ROTA | AI-Powered Lecture Note OCR & Study Platform | Mobile App Developer",
       description:
         "Co-developed a cross-platform mobile application that digitizes handwritten lecture notes using AI-powered OCR, automatically filters for English academic content, and enables community-driven text corrections (\"Objections\"). Architected clean state management with Cubit and local offline persistence with Hive.",
-      link: "",
+      link: "https://github.com/shahddmohamed234/Rota-App",
       skills: ["Flutter", "Dart", "Cubit", "Hive", "AI OCR", "Team Collaboration"],
-    },
-    {
-      name: "Automated CV/OCR Parsing Pipeline | NLP & Document Extraction",
-      description:
-        "An end-to-end automated resume extraction pipeline that parses unstructured PDF and image CVs into validated, structured JSON schemas for recruitment workflows, combining OCR text extraction with custom NLP entity recognition and strict schema validation.",
-      link: "",
-      skills: ["Python", "spaCy", "Pydantic", "OCR", "NLP"],
     },
   ],
   experience: [
@@ -107,14 +100,6 @@ export const siteConfig = {
     },
   ],
   certifications: [
-    {
-      name: "Kaggle 5-Day AI Agents & Vibe Coding Intensive",
-      issuer: "Kaggle",
-      dateRange: "June 2026",
-      details: [
-        "Built AI agents using Agent Development Kit (ADK), Model Context Protocol (MCP), and Antigravity IDE/CLI.",
-      ],
-    },
     {
       name: "MLOps Zoomcamp (Self-Paced)",
       issuer: "DataTalks.Club",
